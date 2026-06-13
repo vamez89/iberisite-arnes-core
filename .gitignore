@@ -1,0 +1,41 @@
+# Arnés AI - Gitignore para seguridad (Iberisite Orchestrator)
+
+## Archivos ignorados por seguridad y limpieza
+
+### Archivos de subproyectos (repositorios destino)
+iberisite-wordpress-theme/
+iberisite-html-css/
+iberisite-backend-php/
+iberisite-frontend-js/
+
+### Cache y archivos generados
+*.min.css
+*.min.js
+.cache
+.gitignore.example
+.eslintcache
+.prettiercache
+
+### Archivos de desarrollo
+.idea/
+.vscode/
+.env.local
+.DS_Store
+Thumbs.db
+node_modules/
+
+### Backup temporales  
+*.bak
+*.orig
+tmp/
+temp/
+
+### Logs (no subir logs sensibles)
+wp-debug.log
+debug.log
+*.log
+
+## Reglas de seguridad Arnés AI:
+- NUNCA commit de archivos con inyecciones detectadas
+- Siempre validar con init.js antes de push
+- memory.md contiene correcciones → precargar siempre
